@@ -1,7 +1,1 @@
-This is a sample file
-Edited file
-checking new changes
-
-checking new branch commit
-
-Created a new branch called "test-branch"
+change commit message
